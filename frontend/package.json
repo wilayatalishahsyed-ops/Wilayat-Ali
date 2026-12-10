@@ -1,0 +1,7 @@
+{
+  "name": "wilayat-portfolio-frontend",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
